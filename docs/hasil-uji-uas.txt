@@ -1,0 +1,70 @@
+== Uji jalur simulasi_bolos() ==
+
+Jalur         : P1
+Masukan       : total=33 (integer), berjalan=8 (integer), hadir=7 (integer), N=2 (integer)
+Urutan harap  : 1 -> 2 -> 3
+Urutan aktual : 1 -> 2 -> 3
+Hasil harap   : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Total pertemuan harus bilangan bulat antara 1 sampai 32.'
+Hasil aktual  : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Total pertemuan harus bilangan bulat antara 1 sampai 32.'
+Salinan jejak : sama dengan hasil asli
+Status        : LULUS
+
+Jalur         : P2
+Masukan       : total=16 (integer), berjalan=8 (integer), hadir=7 (integer), N='abc' (string)
+Urutan harap  : 1 -> 2 -> 4 -> 5 -> 8
+Urutan aktual : 1 -> 2 -> 4 -> 5 -> 8
+Hasil harap   : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Rencana absen berikutnya harus bilangan bulat antara 0 sampai 8.'
+Hasil aktual  : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Rencana absen berikutnya harus bilangan bulat antara 0 sampai 8.'
+Salinan jejak : sama dengan hasil asli
+Status        : LULUS
+
+Jalur         : P3
+Masukan       : total=16 (integer), berjalan=8 (integer), hadir=7 (integer), N=-1 (integer)
+Urutan harap  : 1 -> 2 -> 4 -> 5 -> 6 -> 8
+Urutan aktual : 1 -> 2 -> 4 -> 5 -> 6 -> 8
+Hasil harap   : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Rencana absen berikutnya harus bilangan bulat antara 0 sampai 8.'
+Hasil aktual  : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Rencana absen berikutnya harus bilangan bulat antara 0 sampai 8.'
+Salinan jejak : sama dengan hasil asli
+Status        : LULUS
+
+Jalur         : P4
+Masukan       : total=16 (integer), berjalan=8 (integer), hadir=7 (integer), N=9 (integer)
+Urutan harap  : 1 -> 2 -> 4 -> 5 -> 6 -> 7 -> 8
+Urutan aktual : 1 -> 2 -> 4 -> 5 -> 6 -> 7 -> 8
+Hasil harap   : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Rencana absen berikutnya harus bilangan bulat antara 0 sampai 8.'
+Hasil aktual  : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Rencana absen berikutnya harus bilangan bulat antara 0 sampai 8.'
+Salinan jejak : sama dengan hasil asli
+Status        : LULUS
+
+Jalur         : P6
+Masukan       : total=16 (integer), berjalan=8 (integer), hadir=7 (integer), N=2 (integer)
+Urutan harap  : 1 -> 2 -> 4 -> 5 -> 6 -> 7 -> 9 -> 10 -> 12 -> 13 -> 14 -> 16
+Urutan aktual : 1 -> 2 -> 4 -> 5 -> 6 -> 7 -> 9 -> 10 -> 12 -> 13 -> 14 -> 16
+Hasil harap   : ok=true, status='waspada', sisa_absen=1, persen=70.0, kalimat='Kamu masih boleh absen 1 kali lagi'
+Hasil aktual  : ok=true, status='waspada', sisa_absen=1, persen=70.0, kalimat='Kamu masih boleh absen 1 kali lagi'
+Salinan jejak : sama dengan hasil asli
+Status        : LULUS
+
+Jalur         : P7
+Masukan       : total=16 (integer), berjalan=8 (integer), hadir=7 (integer), N=5 (integer)
+Urutan harap  : 1 -> 2 -> 4 -> 5 -> 6 -> 7 -> 9 -> 10 -> 12 -> 13 -> 15 -> 16
+Urutan aktual : 1 -> 2 -> 4 -> 5 -> 6 -> 7 -> 9 -> 10 -> 12 -> 13 -> 15 -> 16
+Hasil harap   : ok=true, status='tidak_layak', sisa_absen=-2, persen=53.8, kalimat='Rencana ini melewati batas absen'
+Hasil aktual  : ok=true, status='tidak_layak', sisa_absen=-2, persen=53.8, kalimat='Rencana ini melewati batas absen'
+Salinan jejak : sama dengan hasil asli
+Status        : LULUS
+
+== Jalur P5 (simpul 11) ==
+Kombinasi diuji        : 58904
+Mencapai simpul 11     : 0
+Alasan                 : Setelah validasi, total 1..32, berjalan_baru = berjalan + n <= total, dan hadir <= berjalan <= berjalan_baru sehingga validasi di cek_kelayakan_uas() selalu lolos.
+
+== Informasi pelengkap ==
+Kasus informasi : P5 info, N bertipe string
+Masukan         : total=16 (integer), berjalan=8 (integer), hadir=7 (integer), N='-1' (string)
+Urutan harap    : 1 -> 2 -> 4 -> 5 -> 8
+Urutan aktual   : 1 -> 2 -> 4 -> 5 -> 8
+Hasil aktual    : ok=false, status='', sisa_absen=NULL, persen=NULL, pesan='Rencana absen berikutnya harus bilangan bulat antara 0 sampai 8.'
+Salinan jejak   : sama dengan hasil asli
+
+Total: 6 uji, 0 gagal.
